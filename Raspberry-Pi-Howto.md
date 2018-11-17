@@ -34,7 +34,7 @@ fi
 3. chromium 浏览器设置隐藏滚动条
 
 - 在地址栏中输入`chrome://flags/`
-- 将**Overlay Scrollbars**设置成enable自动联网
+- 将**Overlay Scrollbars**设置成enable
 
 4. 开机自启动chromium并访问相关网页
 
