@@ -46,7 +46,9 @@ $ touch chromium.desktop
 # 将一下内容填入此文件中
 [Desktop Entry]
 Type=Application
-Exec=chromium-browser "https://cad-board.surge.sh" -kiosk
+Exec=chromium-browser --noerrors --disable-session-crashed-bubble --incognito --kiosk "https://cad-board.surge.sh"
 ```
 
 然后重启即可
+
+**Note**: Don't display the restore page see [Stop chromium to show "restore session" pop-up on start [solution]](https://www.raspberrypi.org/forums/viewtopic.php?t=212015)
